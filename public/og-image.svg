@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <clipPath id="portrait"><rect x="820" y="74" width="306" height="482" rx="30"/></clipPath>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171110"/>
+      <stop offset="1" stop-color="#251717"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#shade)"/>
+  <circle cx="76" cy="73" r="8" fill="#cf5865"/>
+  <text x="98" y="81" fill="#f7eee9" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="600">Philippe Le Goff</text>
+  <text x="74" y="260" fill="#f7eee9" font-family="DejaVu Serif, serif" font-size="72">Full Stack</text>
+  <text x="74" y="342" fill="#cf5865" font-family="DejaVu Serif, serif" font-size="72" font-style="italic">web &amp; mobile</text>
+  <text x="76" y="398" fill="#c7bbb6" font-family="DejaVu Sans, sans-serif" font-size="25">JavaScript · TypeScript · Near Lyon</text>
+  <rect x="74" y="475" width="488" height="58" rx="29" fill="#9d3543"/>
+  <text x="105" y="512" fill="#fff8f2" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="600">Open to Full Stack opportunities</text>
+  <image href="profile.png" x="820" y="74" width="306" height="482" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+  <rect x="820" y="74" width="306" height="482" rx="30" fill="none" stroke="#5c3a3e" stroke-width="2"/>
+</svg>
